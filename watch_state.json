@@ -1,19 +1,19 @@
 {
   "_budget": {
-    "day": "2026-12-02",
-    "usd": 0.0038
+    "day": "2026-12-03",
+    "usd": 0.0
   },
   "sfda": {
     "last_error": {
       "at": "2026-11-04T15:46:50+00:00",
       "error": "HTTPStatusError: Server error '500 500 Service unavailable (with message)' for url 'https://www.sfda.gov.sa/en/drugs_circulars_withdrawal?page=15'\nFor more information check: ht"
     },
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-12-01T12:13:21+00:00",
     "last_new": "2026-12-01T12:14:49+00:00"
   },
   "fda": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-11-30T23:42:10+00:00",
     "last_new": "2026-11-30T23:44:07+00:00",
     "last_error": {
@@ -22,12 +22,12 @@
     }
   },
   "mhra": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-11-25T20:11:51+00:00",
     "last_new": "2026-11-25T20:12:16+00:00"
   },
   "health_canada": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-12-02T10:51:10+00:00",
     "last_new": "2026-12-02T10:51:54+00:00",
     "etag": "\"6b0e30af-f2edc8\"",
@@ -38,24 +38,24 @@
     }
   },
   "nafdac": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_error": {
       "at": "2026-12-01T12:13:21+00:00",
       "error": "ConnectTimeout: timed out"
     }
   },
   "drap": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-12-02T10:51:10+00:00",
     "last_new": "2026-12-02T10:52:14+00:00"
   },
   "sahpra": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-10-23T14:27:44+00:00",
     "last_new": "2026-10-23T14:34:26+00:00"
   },
   "rwanda": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:16:58+00:00",
     "last_error": {
@@ -64,7 +64,7 @@
     }
   },
   "fda_ghana": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:17:27+00:00",
     "last_error": {
@@ -73,9 +73,9 @@
     }
   },
   "who": {
-    "last_checked": "2026-12-02T10:51:10+00:00",
+    "last_checked": "2026-12-03T13:20:43+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:18:40+00:00",
-    "last_modified": "Wed, 02 Dec 2026 10:48:09 GMT"
+    "last_modified": "Thu, 03 Dec 2026 09:57:02 GMT"
   }
 }
