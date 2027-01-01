@@ -8,12 +8,12 @@
       "at": "2026-12-25T15:42:25+00:00",
       "error": "RemoteProtocolError: Server disconnected without sending a response."
     },
-    "last_checked": "2027-01-01T01:23:24+00:00",
-    "last_changed": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
+    "last_changed": "2027-01-01T08:54:51+00:00",
     "last_new": "2026-12-14T10:44:16+00:00"
   },
   "fda": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_changed": "2026-12-22T00:31:34+00:00",
     "last_new": "2026-12-22T00:34:14+00:00",
     "last_error": {
@@ -22,13 +22,13 @@
     }
   },
   "mhra": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_changed": "2026-12-18T16:55:46+00:00",
     "last_new": "2026-12-18T16:56:14+00:00"
   },
   "health_canada": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
-    "last_changed": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
+    "last_changed": "2027-01-01T08:54:51+00:00",
     "last_new": "2026-12-17T20:33:53+00:00",
     "etag": "\"6b2c81a7-f478c5\"",
     "last_modified": "Thu, 24 Dec 2026 02:21:27 GMT",
@@ -38,17 +38,17 @@
     }
   },
   "nafdac": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_error": {
       "at": "2026-12-28T06:47:38+00:00",
       "error": "ReadTimeout: The read operation timed out"
     },
-    "last_changed": "2027-01-01T01:23:24+00:00",
+    "last_changed": "2027-01-01T08:54:51+00:00",
     "last_new": "2026-12-20T08:08:18+00:00"
   },
   "drap": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
-    "last_changed": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
+    "last_changed": "2027-01-01T08:54:51+00:00",
     "last_new": "2026-12-18T16:56:36+00:00",
     "last_error": {
       "at": "2026-12-29T01:16:35+00:00",
@@ -56,12 +56,12 @@
     }
   },
   "sahpra": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
-    "last_changed": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
+    "last_changed": "2027-01-01T08:54:51+00:00",
     "last_new": "2026-10-23T14:34:26+00:00"
   },
   "rwanda": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:16:58+00:00",
     "last_error": {
@@ -70,7 +70,7 @@
     }
   },
   "fda_ghana": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:17:27+00:00",
     "last_error": {
@@ -79,9 +79,9 @@
     }
   },
   "who": {
-    "last_checked": "2027-01-01T01:23:24+00:00",
+    "last_checked": "2027-01-01T08:54:51+00:00",
     "last_changed": "2026-10-23T17:15:55+00:00",
     "last_new": "2026-10-23T17:18:40+00:00",
-    "last_modified": "Mon, 28 Dec 2026 10:37:38 GMT"
+    "last_modified": "Thu, 31 Dec 2026 23:43:04 GMT"
   }
 }
